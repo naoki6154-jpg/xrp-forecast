@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-30T13:14:48Z",
+  "updated_at": "2026-11-30T15:04:20Z",
   "stage": "0",
   "status": "段階0の構築中：一次データの定時取得が稼働（毎時：Binance・Bybit〈東京経由〉・OKX、1日2回：全8取得先）。過去事実データベースは未着手",
   "data": {},
   "sources": {
     "bitbank": {
       "ok": true,
-      "fetched_at": "2026-11-30T13:14:48Z",
+      "fetched_at": "2026-11-30T15:04:20Z",
       "error": "",
       "rows": 3256,
       "added": 0,
@@ -42,7 +42,7 @@
     },
     "okx": {
       "ok": true,
-      "fetched_at": "2026-11-30T13:14:47Z",
+      "fetched_at": "2026-11-30T15:04:19Z",
       "error": "",
       "rows": 1508,
       "added": 0,
@@ -69,12 +69,12 @@
     },
     "jp_relay": {
       "ok": true,
-      "fetched_at": "2026-11-30T13:14:45Z",
+      "fetched_at": "2026-11-30T15:04:17Z",
       "error": "",
-      "rows": 8482,
-      "added": 20,
+      "rows": 12132,
+      "added": 44,
       "last": "2026-11-30",
-      "note": "取れなかった項目：binance_oi_hist_1h/XRP:403 <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<; binance_lsr_global_1h/XRP:403 <html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<; binance_lsr_top_pos_1h/XRP:403 <html>\r\n<head><title>403 Forbidden</ti"
+      "note": "全項目取得"
     },
     "binance_vision_1h": {
       "ok": true,
@@ -140,5 +140,5 @@
       "note": "API の一覧"
     }
   },
-  "last_fetch_run": "2026-11-30T13:14:42Z"
+  "last_fetch_run": "2026-11-30T15:04:13Z"
 }
