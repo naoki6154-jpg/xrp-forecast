@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-01T00:19:42Z",
+  "checked_at": "2026-12-01T02:32:58Z",
   "taker": {
     "XRP": {
       "ok": true,
       "rows": 3134,
-      "added": 1,
+      "added": 0,
       "first": "2018-05-04",
       "last": "2026-12-01",
       "last_partial": "1",
-      "last_taker_ratio": "0.445894",
+      "last_taker_ratio": "0.531144",
       "blank_ratio_rows": 0,
       "note": ""
     },
     "BTC": {
       "ok": true,
       "rows": 3257,
-      "added": 1,
+      "added": 0,
       "first": "2018-01-01",
       "last": "2026-12-01",
       "last_partial": "1",
-      "last_taker_ratio": "0.426760",
+      "last_taker_ratio": "0.641127",
       "blank_ratio_rows": 0,
       "note": ""
     }
