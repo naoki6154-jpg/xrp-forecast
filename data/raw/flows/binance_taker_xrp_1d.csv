@@ -3134,4 +3134,4 @@ date,volume,taker_buy_volume,taker_ratio,partial,source,fetched_at
 2026-11-30,76629816.50000000,36671202.30000000,0.478550,0,Binance data-api.binance.vision /api/v3/klines XRPUSDT 1d,2026-12-01T00:19:42Z
 2026-12-01,73322564.00000000,36033305.10000000,0.491435,0,Binance data-api.binance.vision /api/v3/klines XRPUSDT 1d,2026-12-02T01:07:15Z
 2026-12-02,59117903.40000000,28929181.50000000,0.489347,0,Binance data-api.binance.vision /api/v3/klines XRPUSDT 1d,2026-12-03T00:26:26Z
-2026-12-03,131019442.00000000,58906270.20000000,0.449599,1,Binance data-api.binance.vision /api/v3/klines XRPUSDT 1d,2026-12-03T11:52:16Z
+2026-12-03,227642518.20000000,95615720.10000000,0.420026,1,Binance data-api.binance.vision /api/v3/klines XRPUSDT 1d,2026-12-03T14:54:26Z
