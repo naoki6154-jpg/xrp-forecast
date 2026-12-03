@@ -3257,4 +3257,4 @@ date,volume,taker_buy_volume,taker_ratio,partial,source,fetched_at
 2026-11-30,22762.08299000,11456.50115000,0.503315,0,Binance data-api.binance.vision /api/v3/klines BTCUSDT 1d,2026-12-01T00:19:44Z
 2026-12-01,23428.23737000,13102.71383000,0.559270,0,Binance data-api.binance.vision /api/v3/klines BTCUSDT 1d,2026-12-02T01:07:17Z
 2026-12-02,18423.83255000,10088.12926000,0.547559,0,Binance data-api.binance.vision /api/v3/klines BTCUSDT 1d,2026-12-03T00:26:29Z
-2026-12-03,106231.52433000,52696.42331000,0.496053,1,Binance data-api.binance.vision /api/v3/klines BTCUSDT 1d,2026-12-03T19:20:58Z
+2026-12-03,119683.33730000,59860.73991000,0.500159,1,Binance data-api.binance.vision /api/v3/klines BTCUSDT 1d,2026-12-03T21:27:17Z
