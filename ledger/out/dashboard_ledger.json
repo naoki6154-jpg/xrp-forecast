@@ -1,6 +1,6 @@
 {
  "ledger/events": {
-  "at": "2026-11-14T23:54:52+09:00",
+  "at": "2026-12-04T22:39:57+09:00",
   "by": "📰 イベント台帳チャット",
   "reference_only": true,
   "note": "参考表示：試運転（11/8〜11/14）が終わるまで予想の計算には使っていません。＊は判断で置いた確率（理由は ledger/calendar.json）。",
@@ -494,14 +494,29 @@
     "outcome": "予想通り",
     "xrp_1h": 1.402,
     "xrp_4h": 0.088,
+    "xrp_1d": -2.383,
+    "btc_1d": -3.418,
+    "source": "BLS PPI 10月分の報道（ロイター・Babypips・stocktitan。公式ページとの照合は未実施）"
+   },
+   {
+    "name": "米雇用統計（11月分）",
+    "at": "2026-12-04T22:30:00+09:00",
+    "metric": "非農業部門雇用者数 前月差",
+    "actual": "-6",
+    "consensus": "86",
+    "surprise": "-92",
+    "unit": "千人",
+    "outcome": "弱い",
+    "xrp_1h": null,
+    "xrp_4h": null,
     "xrp_1d": null,
     "btc_1d": null,
-    "source": "BLS PPI 10月分の報道（ロイター・Babypips・stocktitan。公式ページとの照合は未実施）"
+    "source": "BLS Employment Situation（2026-12-04公表、bls.gov/news.release/empsit.nr0.htm）"
    }
   ]
  },
  "ledger/news": {
-  "at": "2026-11-14T23:54:52+09:00",
+  "at": "2026-12-04T22:39:57+09:00",
   "by": "📰 イベント台帳チャット",
   "reference_only": true,
   "items": [
