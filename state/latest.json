@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04T23:54:46Z",
+  "updated_at": "2026-12-05T01:20:23Z",
   "stage": "0",
   "status": "段階0の構築中：一次データの定時取得が稼働（毎時：Binance・Bybit〈東京経由〉・OKX、1日2回：全8取得先）。過去事実データベースは未着手",
   "data": {},
   "sources": {
     "bitbank": {
       "ok": true,
-      "fetched_at": "2026-12-04T23:54:46Z",
+      "fetched_at": "2026-12-05T01:20:23Z",
       "error": "",
-      "rows": 3260,
-      "added": 0,
-      "last": "2026-12-04",
+      "rows": 3261,
+      "added": 1,
+      "last": "2026-12-05",
       "note": "日足の区切りは bitbank の仕様に従う（タイムスタンプをUTC日付で記録）"
     },
     "kraken": {
@@ -42,11 +42,11 @@
     },
     "okx": {
       "ok": true,
-      "fetched_at": "2026-12-04T23:54:45Z",
+      "fetched_at": "2026-12-05T01:20:22Z",
       "error": "",
-      "rows": 1554,
-      "added": 0,
-      "last": "2026-12-04",
+      "rows": 1556,
+      "added": 2,
+      "last": "2026-12-05",
       "note": ""
     },
     "fred": {
@@ -69,11 +69,11 @@
     },
     "jp_relay": {
       "ok": true,
-      "fetched_at": "2026-12-04T23:54:43Z",
+      "fetched_at": "2026-12-05T01:20:21Z",
       "error": "",
-      "rows": 13912,
-      "added": 13,
-      "last": "2026-12-04",
+      "rows": 13946,
+      "added": 34,
+      "last": "2026-12-05",
       "note": "全項目取得"
     },
     "binance_vision_1h": {
@@ -140,5 +140,5 @@
       "note": "API の一覧"
     }
   },
-  "last_fetch_run": "2026-12-04T23:54:41Z"
+  "last_fetch_run": "2026-12-05T01:20:18Z"
 }
