@@ -1043,6 +1043,8 @@ nfp-2026-10-02,失業率,4.20,4.10,,,%,UNRATE の 2026-10-02 時点の公表値�
 nfp-2026-10-02,非農業部門雇用者数 前月差,29,133,90,-61.0,千人,PAYEMS の 2026-10-02 時点の公表値（ALFRED）から計算。対象月 2026-09,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）／予想：https://forexfundamentals.com/economic-calendar/nfp/2026-11-06（2026-11-07取得、二次情報）
 nfp-2026-11-06,失業率,4.10,4.20,,,%,UNRATE の 2026-11-06 時点の公表値（ALFRED）から計算。対象月 2026-10,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 nfp-2026-11-06,非農業部門雇用者数 前月差,165,60,65,100.0,千人,PAYEMS の 2026-11-06 時点の公表値（ALFRED）から計算。対象月 2026-10,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）／予想：https://forexfundamentals.com/economic-calendar/nfp/2026-11-06（2026-11-07取得、二次情報）
+nfp-2026-12-04,失業率,4.00,4.10,,,%,UNRATE の 2026-12-04 時点の公表値（ALFRED）から計算。対象月 2026-11,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
+nfp-2026-12-04,非農業部門雇用者数 前月差,-6,144,,,千人,PAYEMS の 2026-12-04 時点の公表値（ALFRED）から計算。対象月 2026-11,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 pce-2016-02-01,PCE 前年比,0.58,0.44,,,%,PCEPI の 2016-02-01 時点の公表値（ALFRED）から計算。対象月 2015-12。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 pce-2016-02-01,PCE 前月比,-0.09,0.07,,,%,PCEPI の 2016-02-01 時点の公表値（ALFRED）から計算。対象月 2015-12。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 pce-2016-02-01,コアPCE 前年比,1.41,1.38,,,%,PCEPILFE の 2016-02-01 時点の公表値（ALFRED）から計算。対象月 2015-12。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
