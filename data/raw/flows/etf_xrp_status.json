@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-05T12:25:56Z",
+  "checked_at": "2026-12-06T00:10:00Z",
   "ok": true,
   "rows": 31,
-  "added": 1,
+  "added": 0,
   "last": "2026-12-04",
   "tickers": [
     "GXRP",
@@ -13,6 +13,6 @@
   ],
   "ticker_note": "API の一覧",
   "ticker_errors": [],
-  "first_in_this_fetch": "2026-11-05",
+  "first_in_this_fetch": "2026-11-06",
   "last_total_usd_m": "0.0000"
 }
