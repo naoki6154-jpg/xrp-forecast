@@ -624,3 +624,4 @@ time,api_symbol,openInterest,api_time,symbol,source,fetched_at
 2026-12-06T03:57:42Z,BTCUSDT,116151.796,1796529455695,BTC,https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT（東京のCloud Run経由）,2026-12-06T03:57:42.216351Z
 2026-12-06T05:02:10Z,BTCUSDT,116727.218,1796533323521,BTC,https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT（東京のCloud Run経由）,2026-12-06T05:02:10.114392Z
 2026-12-06T05:59:02Z,BTCUSDT,117018.378,1796536739563,BTC,https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT（東京のCloud Run経由）,2026-12-06T05:59:02.032359Z
+2026-12-06T07:07:33Z,BTCUSDT,117092.312,1796540849145,BTC,https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT（東京のCloud Run経由）,2026-12-06T07:07:33.786946Z
