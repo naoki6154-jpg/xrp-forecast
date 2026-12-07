@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T12:22:33Z",
+  "checked_at": "2026-12-07T00:14:04Z",
   "ok": true,
   "rows": 31,
   "added": 0,
@@ -13,6 +13,6 @@
   ],
   "ticker_note": "API の一覧",
   "ticker_errors": [],
-  "first_in_this_fetch": "2026-11-06",
+  "first_in_this_fetch": "2026-11-09",
   "last_total_usd_m": "0.0000"
 }
