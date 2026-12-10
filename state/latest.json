@@ -132,8 +132,8 @@
     },
     "etf_flows_xrp": {
       "ok": true,
-      "fetched_at": "2026-12-09T07:48:52Z",
-      "rows": 33,
+      "fetched_at": "2026-12-10T01:41:22Z",
+      "rows": 34,
       "added": 1,
       "last": "2026-12-08",
       "error": "",
