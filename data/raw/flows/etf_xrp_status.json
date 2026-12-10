@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-09T07:48:52Z",
+  "checked_at": "2026-12-10T01:41:22Z",
   "ok": true,
-  "rows": 33,
+  "rows": 34,
   "added": 1,
   "last": "2026-12-08",
   "tickers": [
@@ -13,6 +13,6 @@
   ],
   "ticker_note": "API の一覧",
   "ticker_errors": [],
-  "first_in_this_fetch": "2026-11-09",
-  "last_total_usd_m": "-17.6172"
+  "first_in_this_fetch": "2026-11-10",
+  "last_total_usd_m": ""
 }
