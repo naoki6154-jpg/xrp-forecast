@@ -132,10 +132,10 @@
     },
     "etf_flows_xrp": {
       "ok": true,
-      "fetched_at": "2026-12-10T11:25:23Z",
-      "rows": 34,
-      "added": 0,
-      "last": "2026-12-09",
+      "fetched_at": "2026-12-11T04:39:04Z",
+      "rows": 35,
+      "added": 1,
+      "last": "2026-12-10",
       "error": "",
       "note": "API の一覧"
     }
