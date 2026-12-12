@@ -787,9 +787,9 @@ fomc-2026-09-16,誘導目標 下限,3.75,3.50,,,%,会合開始の前日と、終
 fomc-2026-10-28,変更幅,0,,,,bp,上限の差,FRED DFEDTARU
 fomc-2026-10-28,誘導目標 上限,4.00,4.00,4.0,0.00,%,会合開始の前日と、終了の3日後の値,FRED DFEDTARU／予想：https://forexfundamentals.com/economic-calendar/fomc/2026-10-28（2026-11-07取得、二次情報）
 fomc-2026-10-28,誘導目標 下限,3.75,3.75,,,%,会合開始の前日と、終了の3日後の値,FRED DFEDTARL
-fomc-2026-12-09,変更幅,0,,,,bp,上限の差,FRED DFEDTARU
-fomc-2026-12-09,誘導目標 上限,4.00,4.00,,,%,会合開始の前日と、終了の3日後の値,FRED DFEDTARU
-fomc-2026-12-09,誘導目標 下限,3.75,3.75,,,%,会合開始の前日と、終了の3日後の値,FRED DFEDTARL
+fomc-2026-12-09,変更幅,25,,,,bp,上限の差,FRED DFEDTARU
+fomc-2026-12-09,誘導目標 上限,4.25,4.00,,,%,会合開始の前日と、終了の3日後の値,FRED DFEDTARU
+fomc-2026-12-09,誘導目標 下限,4.00,3.75,,,%,会合開始の前日と、終了の3日後の値,FRED DFEDTARL
 nfp-2016-01-08,失業率,5.00,5.00,,,%,UNRATE の 2016-01-08 時点の公表値（ALFRED）から計算。対象月 2015-12,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 nfp-2016-01-08,非農業部門雇用者数 前月差,292,252,,,千人,PAYEMS の 2016-01-08 時点の公表値（ALFRED）から計算。対象月 2015-12,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 nfp-2016-02-05,失業率,4.90,5.00,,,%,UNRATE の 2016-02-05 時点の公表値（ALFRED）から計算。対象月 2016-01,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
