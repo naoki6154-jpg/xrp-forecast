@@ -249,8 +249,8 @@ snapshot_date,expiry,days_to_expiry,underlying,atm_strike,atm_mark_iv_pct,n_opti
 2026-12-15,2027-01-29,44.67,0.74266,0.74,72.61,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-15T16:01:28Z
 2026-12-15,2027-03-26,100.67,0.74399,0.75,77.03,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-15T16:01:28Z
 2026-12-16,2026-12-16,0.13,0.74451,0.74,59.19,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T04:45:44Z
-2026-12-16,2026-12-17,1.13,0.7447,0.74,66.30,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T04:45:44Z
-2026-12-16,2026-12-18,2.13,0.74475,0.74,66.33,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T04:45:44Z
-2026-12-16,2026-12-25,9.13,0.74499,0.75,64.62,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T04:45:44Z
-2026-12-16,2027-01-29,44.13,0.74596,0.75,71.19,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T04:45:44Z
-2026-12-16,2027-03-26,100.13,0.74725,0.75,76.67,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T04:45:44Z
+2026-12-16,2026-12-17,0.92,0.73579,0.74,63.85,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T09:50:00Z
+2026-12-16,2026-12-18,1.92,0.7359,0.74,65.35,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T09:50:00Z
+2026-12-16,2026-12-25,8.92,0.73551,0.75,65.99,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T09:50:00Z
+2026-12-16,2027-01-29,43.92,0.73743,0.74,72.96,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T09:50:00Z
+2026-12-16,2027-03-26,99.92,0.7371,0.75,77.48,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-16T09:50:00Z
