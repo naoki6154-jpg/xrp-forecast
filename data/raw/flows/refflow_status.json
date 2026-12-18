@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T09:57:23Z",
+  "checked_at": "2026-12-18T16:26:50Z",
   "taker": {
     "XRP": {
       "ok": true,
@@ -8,7 +8,7 @@
       "first": "2018-05-04",
       "last": "2026-12-18",
       "last_partial": "1",
-      "last_taker_ratio": "0.454361",
+      "last_taker_ratio": "0.488922",
       "blank_ratio_rows": 0,
       "note": ""
     },
@@ -19,7 +19,7 @@
       "first": "2018-01-01",
       "last": "2026-12-18",
       "last_partial": "1",
-      "last_taker_ratio": "0.478866",
+      "last_taker_ratio": "0.496314",
       "blank_ratio_rows": 0,
       "note": ""
     }
