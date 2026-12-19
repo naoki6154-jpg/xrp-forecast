@@ -700,3 +700,4 @@ time,api_symbol,openInterest,api_time,symbol,source,fetched_at
 2026-12-19T01:15:08Z,XRPUSDT,240216762.7,1797642906268,XRP,https://fapi.binance.com/fapi/v1/openInterest?symbol=XRPUSDT（東京のCloud Run経由）,2026-12-19T01:15:08.666044Z
 2026-12-19T04:54:21Z,XRPUSDT,241530923.4,1797656054412,XRP,https://fapi.binance.com/fapi/v1/openInterest?symbol=XRPUSDT（東京のCloud Run経由）,2026-12-19T04:54:21.285974Z
 2026-12-19T10:37:18Z,XRPUSDT,241209958.6,1797676633415,XRP,https://fapi.binance.com/fapi/v1/openInterest?symbol=XRPUSDT（東京のCloud Run経由）,2026-12-19T10:37:18.835805Z
+2026-12-19T15:28:58Z,XRPUSDT,241714149.1,1797694136148,XRP,https://fapi.binance.com/fapi/v1/openInterest?symbol=XRPUSDT（東京のCloud Run経由）,2026-12-19T15:28:58.567744Z
