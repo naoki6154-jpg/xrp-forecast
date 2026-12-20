@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-12-19T05:41:45Z",
+  "checked_at": "2026-12-20T05:35:49Z",
   "symbols_in_universe": 718,
   "months_todo_at_start": 0,
   "backfill_stopped_by_time": false,
   "recent_symbols": 520,
   "ok": true,
-  "rows": 3276,
+  "rows": 3277,
   "first_valued": "2019-04-18",
   "last": {
-    "date": "2026-12-18",
-    "value": "64.0",
+    "date": "2026-12-19",
+    "value": "62.0",
     "n_coins": 50,
-    "n_beat": 32,
-    "btc_ret_90d_pct": "-43.70",
+    "n_beat": 31,
+    "btc_ret_90d_pct": "-42.01",
     "source": "自前計算（Binance USDT現物の売買代金上位50、90日騰落率がBTCを上回った割合。docs/altseason.md）",
-    "fetched_at": "2026-12-19T05:41:45Z"
+    "fetched_at": "2026-12-20T05:35:49Z"
   },
   "note": "",
-  "seconds": 111
+  "seconds": 83
 }
