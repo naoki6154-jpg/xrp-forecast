@@ -52,9 +52,7 @@ def s3_list(prefix, delimiter="/"):
     while True:
         url = (f"{S3}?delimiter={urllib.parse.quote(delimiter)}&prefix={urllib.parse.quote(prefix)}"
                + (f"&marker={urllib.parse.quote(marker)}" if marker else ""))
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            xml = r.read().decode("utf-8")
+        xml = http_get(url, timeout=60, retries=5, as_json=False).decode("utf-8")  # 通信の一時的な切断に備えて再試行
         p = re.findall(r"<Prefix>([^<]+)</Prefix>", xml)[1:]  # 先頭は問い合わせた prefix 自身
         k = re.findall(r"<Key>([^<]+)</Key>", xml)
         prefixes += p
@@ -66,7 +64,15 @@ def s3_list(prefix, delimiter="/"):
 
 
 def universe_symbols():
-    prefixes, _ = s3_list("data/spot/monthly/klines/")
+    try:
+        prefixes, _ = s3_list("data/spot/monthly/klines/")
+    except Exception as e:  # noqa: BLE001
+        # 一覧が取れない回は、前回までに取り込んだ銘柄で代用する（銘柄の入れ替わりは月単位なので影響は小さい）
+        cached = _cached_symbols()
+        if not cached:
+            raise
+        print(f"[注意] S3の一覧が取れず、取り込み済みの {len(cached)}銘柄で代用（{type(e).__name__}: {str(e)[:80]}）")
+        return cached
     pairs = [p.rstrip("/").split("/")[-1] for p in prefixes]
     usdt = [s for s in pairs if s.endswith("USDT") and len(s) > 4]
     bases = {s[:-4] for s in usdt}
@@ -80,6 +86,17 @@ def universe_symbols():
             continue  # レバレッジトークン（例：BTCUP、BNBBULL）
         out.append(s)
     return sorted(out)
+
+
+def _cached_symbols():
+    path = os.path.join(UNI, "_months_done.csv")
+    if not os.path.exists(path):
+        return []
+    import csv
+    with open(path, newline="", encoding="utf-8") as f:
+        rd = csv.DictReader(f)
+        col = "symbol" if rd.fieldnames and "symbol" in rd.fieldnames else (rd.fieldnames or [None])[0]
+        return sorted({r[col] for r in rd if r.get(col)})
 
 
 def load_done():
@@ -171,7 +188,7 @@ def _safe(fn, *a):
 
 def recent(fetched_at, universe):
     """直近（最大60日）：取引中の USDT 銘柄の日足を公開データ専用 API から"""
-    info = http_get(f"{LIVE}/exchangeInfo?permissions=SPOT", retries=2)
+    info = http_get(f"{LIVE}/exchangeInfo?permissions=SPOT", timeout=60, retries=5)
     trading = [x["symbol"] for x in info["symbols"] if x.get("status") == "TRADING" and x.get("quoteAsset") == "USDT"]
     allowed = set(universe)
     syms = [s for s in trading if s in allowed]
