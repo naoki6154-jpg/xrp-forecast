@@ -1,93 +1,93 @@
 {
-  "updated_at": "2026-12-19T22:55:40Z",
+  "updated_at": "2026-12-20T00:54:30Z",
   "stage": "0",
   "status": "段階0の構築中：一次データの定時取得が稼働（毎時：Binance・Bybit〈東京経由〉・OKX、1日2回：全8取得先）。過去事実データベースは未着手",
   "data": {},
   "sources": {
     "bitbank": {
       "ok": true,
-      "fetched_at": "2026-12-19T22:55:40Z",
+      "fetched_at": "2026-12-20T00:53:56Z",
       "error": "",
-      "rows": 3275,
-      "added": 0,
-      "last": "2026-12-19",
+      "rows": 3276,
+      "added": 1,
+      "last": "2026-12-20",
       "note": "日足の区切りは bitbank の仕様に従う（タイムスタンプをUTC日付で記録）"
     },
     "kraken": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:28:33Z",
+      "fetched_at": "2026-12-20T00:53:56Z",
       "error": "",
-      "rows": 3052,
-      "added": 0,
-      "last": "2026-12-19",
-      "note": "XRP:763行, BTC:763行, ETH:763行, XLM:763行"
+      "rows": 3056,
+      "added": 4,
+      "last": "2026-12-20",
+      "note": "XRP:764行, BTC:764行, ETH:764行, XLM:764行"
     },
     "binance_vision": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:28:37Z",
+      "fetched_at": "2026-12-20T00:54:02Z",
       "error": "",
       "rows": 12823,
-      "added": 4,
+      "added": 0,
       "last": "2026-12-18",
       "note": "XRP:3151行, BTC:3274行, ETH:3274行, XLM:3124行"
     },
     "fear_greed": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:28:43Z",
+      "fetched_at": "2026-12-20T00:54:08Z",
       "error": "",
-      "rows": 3240,
-      "added": 0,
-      "last": "2026-12-19",
+      "rows": 3241,
+      "added": 1,
+      "last": "2026-12-20",
       "note": ""
     },
     "okx": {
       "ok": true,
-      "fetched_at": "2026-12-19T22:55:39Z",
+      "fetched_at": "2026-12-20T00:54:10Z",
       "error": "",
-      "rows": 1704,
-      "added": 0,
-      "last": "2026-12-19",
+      "rows": 1706,
+      "added": 2,
+      "last": "2026-12-20",
       "note": ""
     },
     "fred": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:28:55Z",
+      "fetched_at": "2026-12-20T00:54:19Z",
       "error": "",
       "rows": 40203,
-      "added": 3,
+      "added": 0,
       "last": "2026-12-19",
       "note": "16系列＋初回発表値6系列＋発表日3種"
     },
     "polymarket": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:28:56Z",
+      "fetched_at": "2026-12-20T00:54:21Z",
       "error": "",
-      "rows": 30113,
-      "added": 32,
-      "last": "2026-12-19",
-      "note": "本日 707市場"
+      "rows": 30816,
+      "added": 703,
+      "last": "2026-12-20",
+      "note": "本日 703市場"
     },
     "jp_relay": {
       "ok": true,
-      "fetched_at": "2026-12-19T22:55:36Z",
+      "fetched_at": "2026-12-20T00:54:24Z",
       "error": "",
-      "rows": 19268,
-      "added": 44,
-      "last": "2026-12-19",
+      "rows": 19304,
+      "added": 36,
+      "last": "2026-12-20",
       "note": "全項目取得"
     },
     "binance_vision_1h": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:28:41Z",
+      "fetched_at": "2026-12-20T00:54:06Z",
       "error": "",
       "rows": 153985,
-      "added": 48,
+      "added": 0,
       "last": "2026-12-18",
       "note": "XRP:75529行, BTC:78456行"
     },
     "binance_funding_hist": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:28:43Z",
+      "fetched_at": "2026-12-20T00:54:08Z",
       "error": "",
       "rows": 15140,
       "added": 0,
@@ -96,38 +96,38 @@
     },
     "deribit": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:29:00Z",
+      "fetched_at": "2026-12-20T00:54:25Z",
       "error": "",
-      "rows": 18410,
-      "added": 28,
-      "last": "2026-12-19",
-      "note": "XRPオプション 308銘柄"
+      "rows": 18722,
+      "added": 312,
+      "last": "2026-12-20",
+      "note": "XRPオプション 310銘柄"
     },
     "stablecoins": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:29:00Z",
+      "fetched_at": "2026-12-20T00:54:25Z",
       "error": "",
       "rows": 9638,
-      "added": 1,
+      "added": 0,
       "last": "2026-12-19",
       "note": "全体（all）・USDT・USDC"
     },
     "etf_flows": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:29:03Z",
+      "fetched_at": "2026-12-20T00:54:27Z",
       "error": "",
       "rows": 1370,
       "added": 0,
-      "last": "2026-12-19",
+      "last": "2026-12-20",
       "note": "XRPのETFはFarsideが扱っていないため未取得"
     },
     "xrpl": {
       "ok": true,
-      "fetched_at": "2026-12-19T15:29:05Z",
+      "fetched_at": "2026-12-20T00:54:30Z",
       "error": "",
-      "rows": 1456,
+      "rows": 1465,
       "added": 9,
-      "last": "2026-12-19",
+      "last": "2026-12-20",
       "note": "追跡アドレス 8件、その残高の合計 62 XRP（エスクローはアドレス未確認のため未取得）"
     },
     "etf_flows_xrp": {
@@ -140,5 +140,5 @@
       "note": "API の一覧"
     }
   },
-  "last_fetch_run": "2026-12-19T22:55:34Z"
+  "last_fetch_run": "2026-12-20T00:53:55Z"
 }
