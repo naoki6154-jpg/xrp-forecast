@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-21T01:14:35Z",
+  "updated_at": "2026-12-21T05:14:59Z",
   "stage": "0",
   "status": "段階0の構築中：一次データの定時取得が稼働（毎時：Binance・Bybit〈東京経由〉・OKX、1日2回：全8取得先）。過去事実データベースは未着手",
   "data": {},
   "sources": {
     "bitbank": {
       "ok": true,
-      "fetched_at": "2026-12-21T01:14:01Z",
+      "fetched_at": "2026-12-21T05:14:59Z",
       "error": "",
       "rows": 3277,
-      "added": 1,
+      "added": 0,
       "last": "2026-12-21",
       "note": "日足の区切りは bitbank の仕様に従う（タイムスタンプをUTC日付で記録）"
     },
@@ -42,10 +42,10 @@
     },
     "okx": {
       "ok": true,
-      "fetched_at": "2026-12-21T01:14:15Z",
+      "fetched_at": "2026-12-21T05:14:58Z",
       "error": "",
       "rows": 1716,
-      "added": 2,
+      "added": 0,
       "last": "2026-12-21",
       "note": ""
     },
@@ -69,10 +69,10 @@
     },
     "jp_relay": {
       "ok": true,
-      "fetched_at": "2026-12-21T01:14:28Z",
+      "fetched_at": "2026-12-21T05:14:56Z",
       "error": "",
-      "rows": 19680,
-      "added": 36,
+      "rows": 19736,
+      "added": 56,
       "last": "2026-12-21",
       "note": "全項目取得"
     },
@@ -140,5 +140,5 @@
       "note": "API の一覧"
     }
   },
-  "last_fetch_run": "2026-12-21T01:14:00Z"
+  "last_fetch_run": "2026-12-21T05:14:54Z"
 }
