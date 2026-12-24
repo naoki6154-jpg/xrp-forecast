@@ -1568,3 +1568,7 @@ pce-2026-11-25,PCE 前年比,3.84,3.67,,,%,PCEPI の 2026-11-25 時点の公表�
 pce-2026-11-25,PCE 前月比,0.32,0.50,,,%,PCEPI の 2026-11-25 時点の公表値（ALFRED）から計算。対象月 2026-10。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 pce-2026-11-25,コアPCE 前年比,3.26,3.14,,,%,PCEPILFE の 2026-11-25 時点の公表値（ALFRED）から計算。対象月 2026-10。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
 pce-2026-11-25,コアPCE 前月比,0.29,0.32,,,%,PCEPILFE の 2026-11-25 時点の公表値（ALFRED）から計算。対象月 2026-10。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
+pce-2026-12-23,PCE 前年比,3.75,3.90,,,%,PCEPI の 2026-12-23 時点の公表値（ALFRED）から計算。対象月 2026-11。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
+pce-2026-12-23,PCE 前月比,0.06,0.34,,,%,PCEPI の 2026-12-23 時点の公表値（ALFRED）から計算。対象月 2026-11。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
+pce-2026-12-23,コアPCE 前年比,3.41,3.32,,,%,PCEPILFE の 2026-12-23 時点の公表値（ALFRED）から計算。対象月 2026-11。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
+pce-2026-12-23,コアPCE 前月比,0.25,0.31,,,%,PCEPILFE の 2026-12-23 時点の公表値（ALFRED）から計算。対象月 2026-11。公表値は指数の丸めにより0.1ポイント違うことがある,FRED/ALFRED API series/observations（realtime_start=realtime_end=発表日）
