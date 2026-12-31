@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-31T03:47:57Z",
+  "checked_at": "2026-12-31T18:56:48Z",
   "ok": true,
   "rows": 48,
-  "added": 1,
-  "last": "2026-12-29",
+  "added": 0,
+  "last": "2026-12-30",
   "tickers": [
     "GXRP",
     "TOXR",
@@ -14,5 +14,5 @@
   "ticker_note": "API の一覧",
   "ticker_errors": [],
   "first_in_this_fetch": "2026-12-01",
-  "last_total_usd_m": ""
+  "last_total_usd_m": "3.5154"
 }
