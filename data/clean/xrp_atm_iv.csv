@@ -357,3 +357,9 @@ snapshot_date,expiry,days_to_expiry,underlying,atm_strike,atm_mark_iv_pct,n_opti
 2026-12-31,2027-01-15,14.59,0.7352,0.74,63.69,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-31T17:55:04Z
 2026-12-31,2027-01-29,28.59,0.73569,0.74,66.71,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-31T17:55:04Z
 2026-12-31,2027-03-26,84.59,0.73833,0.75,69.21,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2026-12-31T17:55:04Z
+2027-01-01,2027-01-01,0.22,0.74097,0.74,54.45,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2027-01-01T02:42:49Z
+2027-01-01,2027-01-02,1.22,0.74104,0.74,56.14,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2027-01-01T02:42:49Z
+2027-01-01,2027-01-08,7.22,0.74098,0.74,60.99,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2027-01-01T02:42:49Z
+2027-01-01,2027-01-15,14.22,0.74132,0.74,63.94,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2027-01-01T02:42:49Z
+2027-01-01,2027-01-29,28.22,0.7418,0.74,66.29,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2027-01-01T02:42:49Z
+2027-01-01,2027-03-26,84.22,0.74153,0.75,67.88,2,行使価格が原資産価格に最も近いコール・プットの mark_iv の平均,data/raw/deribit/xrp_options_snapshot.csv から計算,2027-01-01T02:42:49Z
