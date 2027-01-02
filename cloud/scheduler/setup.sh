@@ -5,7 +5,7 @@
 # GitHub 側の定時起動（cron）はそのまま残すので、両方から起動されても、同じ時間のデータが重なるだけで害はない。
 #
 # 必要なもの：GitHub の細かい権限の鍵（fine-grained token）。対象は xrp-forecast だけ、権限は Actions の Read and write だけ。
-# 鍵は実行中に貼り付けてもらい、画面にもファイルにも残さない（Cloud Scheduler の設定の中にだけ入る）。
+# 鍵は Secret Manager の github-dispatch から読むか、実行中に貼り付けてもらう。画面やファイルには出さない。
 # 使い方： cd ~/xrp-forecast && git pull -q && bash cloud/scheduler/setup.sh
 set -euo pipefail
 PROJECT=xrp-forecast
@@ -15,11 +15,20 @@ API=https://api.github.com/repos/$REPO/actions/workflows
 
 echo "=== 1/4 プロジェクトを選択し、Cloud Scheduler を有効化（1分ほど） ==="
 gcloud config set project "$PROJECT" --quiet
-gcloud services enable cloudscheduler.googleapis.com --quiet
+gcloud services enable cloudscheduler.googleapis.com secretmanager.googleapis.com --quiet
 
 echo "=== 2/4 GitHub の鍵を確認 ==="
-echo "GitHub で作った鍵（github_pat_ で始まる文字列）を貼り付けて Enter を押してください。画面には表示されません。"
-read -rs GH_TOKEN; echo
+# スマホでは端末への貼り付けがうまくいかないことがあるため、先に Secret Manager（名前 github-dispatch）に
+# 画面の入力欄から鍵を保存しておけば、ここではそれを読む。無ければ貼り付けてもらう。
+SECRET=github-dispatch
+if gcloud secrets describe "$SECRET" >/dev/null 2>&1; then
+  GH_TOKEN=$(gcloud secrets versions access latest --secret="$SECRET" | tr -d '[:space:]')
+  echo "Secret Manager の $SECRET に保存された鍵を使います。"
+else
+  echo "GitHub で作った鍵（github_pat_ で始まる文字列）を貼り付けて Enter を押してください。画面には表示されません。"
+  read -rs GH_TOKEN; echo
+  GH_TOKEN=$(printf '%s' "$GH_TOKEN" | tr -d '[:space:]')
+fi
 case "$GH_TOKEN" in github_pat_*) ;; *) echo "github_pat_ で始まる鍵ではないので中止しました。"; exit 1 ;; esac
 code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" \
   -H "Accept: application/vnd.github+json" "$API/fetch-hourly.yml")
