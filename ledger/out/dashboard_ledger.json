@@ -1,6 +1,6 @@
 {
  "ledger/events": {
-  "at": "2026-12-04T22:39:57+09:00",
+  "at": "2027-01-02T09:32:46+09:00",
   "by": "📰 イベント台帳チャット",
   "reference_only": true,
   "note": "参考表示：試運転（11/8〜11/14）が終わるまで予想の計算には使っていません。＊は判断で置いた確率（理由は ledger/calendar.json）。",
@@ -507,16 +507,46 @@
     "surprise": "-92",
     "unit": "千人",
     "outcome": "弱い",
+    "xrp_1h": -1.055,
+    "xrp_4h": -4.658,
+    "xrp_1d": -11.948,
+    "btc_1d": -18.714,
+    "source": "BLS Employment Situation（2026-12-04公表、bls.gov/news.release/empsit.nr0.htm）"
+   },
+   {
+    "name": "市場構造法案（CLARITY）の年内成立",
+    "at": "2026-12-31T23:59:00+09:00",
+    "metric": "12/31までに署名され成立したか",
+    "actual": "",
+    "consensus": "",
+    "surprise": "",
+    "unit": "",
+    "outcome": "不成立",
     "xrp_1h": null,
     "xrp_4h": null,
     "xrp_1d": null,
     "btc_1d": null,
-    "source": "BLS Employment Situation（2026-12-04公表、bls.gov/news.release/empsit.nr0.htm）"
+    "source": "Decrypt「The Year in Crypto Policy 2026」（2026-12-29、cryptonews.net転載）：法案は9/15の上院手続き投票49対50で止まったまま、今の議会の終わりで失効と報道。Quorum（2026-11-23）も同じ"
+   },
+   {
+    "name": "イラン情勢（ホルムズ海峡）",
+    "at": "2026-12-31T23:59:00+09:00",
+    "metric": "年末までの状況の区分",
+    "actual": "",
+    "consensus": "",
+    "surprise": "",
+    "unit": "",
+    "outcome": "現状が続く",
+    "xrp_1h": null,
+    "xrp_4h": null,
+    "xrp_1d": null,
+    "btc_1d": null,
+    "source": "IBTimes UK（2027-01-01）：JMICの年末の注意報で通航は2025年より大きく少ないまま、12月は海峡で22隻以上が被弾、米国は追加攻撃を検討中だが実施は未確認、協議は合意に至らず。Wikipedia「2026 Strait of Hormuz crisis」も11〜12月に合意・再開の記載なし"
    }
   ]
  },
  "ledger/news": {
-  "at": "2026-12-04T22:39:57+09:00",
+  "at": "2027-01-02T09:32:46+09:00",
   "by": "📰 イベント台帳チャット",
   "reference_only": true,
   "items": [
